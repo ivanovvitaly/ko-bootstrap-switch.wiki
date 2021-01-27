@@ -1,1 +1,1 @@
-Welcome to the ko-bootstrap-switch wiki!
+Welcome to the ko-bootstrap-switch wiki
